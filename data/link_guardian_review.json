@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:24:48Z",
+  "updated_at": "2026-12-06T07:14:33Z",
   "total_items": 16,
   "summary": {
     "unique_skus": 16,
@@ -16,7 +16,7 @@
   },
   "items": [
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -32,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (99x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (100x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -76,7 +76,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (181x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (182x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -121,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (106x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (107x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -165,7 +165,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (112x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (113x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +210,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (179x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (180x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -254,7 +254,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (73x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (74x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -283,7 +283,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -299,7 +299,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (7x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (8x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -328,7 +328,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -344,7 +344,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (19x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (20x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -373,7 +373,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -389,7 +389,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (153x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (154x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -418,7 +418,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -434,7 +434,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (51x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (52x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -479,7 +479,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (111x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (112x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -508,7 +508,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -524,7 +524,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (38x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (39x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -551,7 +551,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -567,7 +567,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (71x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (72x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -596,7 +596,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -612,7 +612,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (218x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (219x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -641,7 +641,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -657,7 +657,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (5x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (6x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -686,7 +686,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-05T20:17:50Z",
+      "happened_at": "2026-12-06T07:10:32Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -702,7 +702,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (39x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (40x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
