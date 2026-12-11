@@ -1,23 +1,22 @@
 {
-  "updated_at": "2026-12-10T22:28:37Z",
-  "total_items": 11,
+  "updated_at": "2026-12-11T14:55:43Z",
+  "total_items": 12,
   "summary": {
-    "unique_skus": 11,
+    "unique_skus": 12,
     "by_state": {
-      "review_only_storefront": 11
+      "review_only_storefront": 12
     },
     "by_reason": {
-      "storefront_social_lists_invalid": 10,
-      "social_profile_needs_review": 1
+      "storefront_social_lists_invalid": 12
     },
     "by_action": {
-      "trocar_link": 11
+      "trocar_link": 12
     },
-    "high_priority": 11
+    "high_priority": 12
   },
   "items": [
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -33,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (103x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (104x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -61,7 +60,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -77,7 +76,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (189x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (190x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -106,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -122,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (114x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (115x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -150,7 +149,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -166,7 +165,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (187x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (188x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +193,97 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
+      "state": "review_only_storefront",
+      "state_label": "review_only_storefront",
+      "priority": "alta",
+      "issue_number": 99,
+      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/99",
+      "issue_title": "🫒✨ [CMS] Produto: Kit 2 Spray de Cozinha Epsilon EPS-412 (200ml) – Preto + Branco",
+      "sku": "kit-2-spray-cozinha-epsilon-eps-412-200ml-preto-branco",
+      "title": "Kit 2 Spray de Cozinha Epsilon EPS-412 (200ml) – Borrifador Pulverizador para Óleo/Azeite (Preto + Branco)",
+      "id_busca": "5J5PKG-MQL7",
+      "status": 200,
+      "reason": "storefront_social_lists_invalid",
+      "reason_bucket": "storefront_social_lists_invalid",
+      "reason_bucket_label": "storefront social /lists inválido",
+      "confidence_score": 23,
+      "confidence_bucket": "invalido",
+      "memory_note": "histórico recorrente (81x /lists, 0x listing)",
+      "guardian_last_good_open_url": "",
+      "guardian_last_good_check_url": "",
+      "guardian_last_good_confirmed_at": "",
+      "action_suggested": "trocar_link",
+      "needs_manual_check": true,
+      "checked_url": "https://meli.la/2gpLrhX",
+      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
+      "open_url": "https://meli.la/2gpLrhX",
+      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BAN%2FN039Bf9naCL%2BFNMtXEMoDXwpVSanadrDeRoQ9uqb4fUm0p1WGwWZLxUjaWwFbcP5oX5ARXf6w7z0C21s87yxvj5W1Rkms1vjCyxeQrPqsHCYCN6gZz%2Fxk48OVoBt1dghYPh6ms6lwQLzT2OOo0LUWFL0UU4I4DE684%2BhMSa2%2BgiHde9YKFTY4q6%2BtdyOsGB0q2c%3D",
+      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-MQL7&tid=28946b13-8908-4b8a-8f04-b89b8ca29b4e",
+      "short_url": "https://meli.la/2gpLrhX",
+      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BAN%2FN039Bf9naCL%2BFNMtXEMoDXwpVSanadrDeRoQ9uqb4fUm0p1WGwWZLxUjaWwFbcP5oX5ARXf6w7z0C21s87yxvj5W1Rkms1vjCyxeQrPqsHCYCN6gZz%2Fxk48OVoBt1dghYPh6ms6lwQLzT2OOo0LUWFL0UU4I4DE684%2BhMSa2%2BgiHde9YKFTY4q6%2BtdyOsGB0q2c%3D",
+      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BAN%2FN039Bf9naCL%2BFNMtXEMoDXwpVSanadrDeRoQ9uqb4fUm0p1WGwWZLxUjaWwFbcP5oX5ARXf6w7z0C21s87yxvj5W1Rkms1vjCyxeQrPqsHCYCN6gZz%2Fxk48OVoBt1dghYPh6ms6lwQLzT2OOo0LUWFL0UU4I4DE684%2BhMSa2%2BgiHde9YKFTY4q6%2BtdyOsGB0q2c%3D",
+      "active": true,
+      "featured": false,
+      "smart_categories": [],
+      "badges": [
+        "Achados do Dia",
+        "Cozinha",
+        "Spray de Óleo",
+        "Borrifador",
+        "Pulverizador",
+        "Azeite",
+        "Controle de Porção",
+        "200ml"
+      ]
+    },
+    {
+      "happened_at": "2026-12-11T14:49:14Z",
+      "state": "review_only_storefront",
+      "state_label": "review_only_storefront",
+      "priority": "alta",
+      "issue_number": 33,
+      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/33",
+      "issue_title": "[CMS] Produto: Cadeira de Escritório Newconcept 351049 (Mesh) — Preta",
+      "sku": "cadeira-escritorio-newconcept-351049-mesh-preta",
+      "title": "Cadeira de Escritório Newconcept 351049 — Mesh, Altura Regulável, Giratória (Preta)",
+      "id_busca": "5J5PKG-LWRG",
+      "status": 200,
+      "reason": "storefront_social_lists_invalid",
+      "reason_bucket": "storefront_social_lists_invalid",
+      "reason_bucket_label": "storefront social /lists inválido",
+      "confidence_score": 23,
+      "confidence_bucket": "invalido",
+      "memory_note": "histórico recorrente (23x /lists, 0x listing)",
+      "guardian_last_good_open_url": "",
+      "guardian_last_good_check_url": "",
+      "guardian_last_good_confirmed_at": "",
+      "action_suggested": "trocar_link",
+      "needs_manual_check": true,
+      "checked_url": "https://mercadolivre.com/sec/25NyQiY",
+      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
+      "open_url": "https://mercadolivre.com/sec/25NyQiY",
+      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BEObcaRS5EYlhXpLPgBnssfV7scn6C3UqvT6otQLndiYVJ7opDNY5CAki8uRF7xYdA%2BmFjQfRF4DVa2UuzmzpSREfU1VEmo92%2BiqouZrL92BWvKwUa%2BbPFMZ%2FiN8iOYVBJEbwkYdhcryoqJ91JSuj8EhlPEa51BztzKNN73OgC4p4tTBrUe7dZfDrrblFSPEL8viezE%3D",
+      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-LWRG&tid=10209151-92c7-4031-8ed4-b63cce836489",
+      "short_url": "",
+      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BEObcaRS5EYlhXpLPgBnssfV7scn6C3UqvT6otQLndiYVJ7opDNY5CAki8uRF7xYdA%2BmFjQfRF4DVa2UuzmzpSREfU1VEmo92%2BiqouZrL92BWvKwUa%2BbPFMZ%2FiN8iOYVBJEbwkYdhcryoqJ91JSuj8EhlPEa51BztzKNN73OgC4p4tTBrUe7dZfDrrblFSPEL8viezE%3D",
+      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BEObcaRS5EYlhXpLPgBnssfV7scn6C3UqvT6otQLndiYVJ7opDNY5CAki8uRF7xYdA%2BmFjQfRF4DVa2UuzmzpSREfU1VEmo92%2BiqouZrL92BWvKwUa%2BbPFMZ%2FiN8iOYVBJEbwkYdhcryoqJ91JSuj8EhlPEa51BztzKNN73OgC4p4tTBrUe7dZfDrrblFSPEL8viezE%3D",
+      "active": true,
+      "featured": false,
+      "smart_categories": [],
+      "badges": [
+        "Achados do Dia",
+        "Home Office",
+        "Cadeira de Escritório",
+        "Mesh",
+        "Encosto Respirável",
+        "Altura Regulável",
+        "Giratória 360°",
+        "Preto"
+      ]
+    },
+    {
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +299,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (161x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (162x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -239,7 +328,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -255,7 +344,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (59x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (60x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -284,7 +373,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -300,7 +389,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (153x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (154x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -329,7 +418,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -345,7 +434,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (79x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (80x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -374,7 +463,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -390,7 +479,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (226x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (227x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -419,7 +508,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-10T22:22:12Z",
+      "happened_at": "2026-12-11T14:49:14Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -435,7 +524,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (47x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (48x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -461,51 +550,6 @@
         "Colônia Feminina",
         "Perfumaria",
         "Fragrância Floral"
-      ]
-    },
-    {
-      "happened_at": "2026-12-10T22:22:12Z",
-      "state": "review_only_storefront",
-      "state_label": "review_only_storefront",
-      "priority": "alta",
-      "issue_number": 243,
-      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/243",
-      "issue_title": "Máscara Maravicherry FRAN 6g",
-      "sku": "fran-maravicherry-mascara-cilios-preto-6g",
-      "title": "Máscara para Cílios Maravicherry FRAN by Franciny Ehlke Preto 6g",
-      "id_busca": "5J5PKG-WL6G",
-      "status": 200,
-      "reason": "social_profile_needs_review",
-      "reason_bucket": "storefront_profile_needs_review",
-      "reason_bucket_label": "perfil social com revisão manual",
-      "confidence_score": 60,
-      "confidence_bucket": "revisar_manual",
-      "memory_note": "histórico recorrente (1x /lists, 0x listing)",
-      "guardian_last_good_open_url": "",
-      "guardian_last_good_check_url": "",
-      "guardian_last_good_confirmed_at": "",
-      "action_suggested": "trocar_link",
-      "needs_manual_check": true,
-      "checked_url": "https://meli.la/2vZcCPX",
-      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BL%2BE1WqKYGG1688LPJVWU23A9CJgY%2FGHrSRLWGCc8I%2Fec7mVjMTvxirZ469oWSDN7hWqopuIZUvs9WOUu5F0WgjQmtUI1w%2Fx9NkM6Jq9bUwHzCfNuCZc%2FbEvqsFCOjl54CE%2BVnoUp3mbAqU%2Fpe2Y7%2FXcJwLhCDB8gMGpYE5ZzC2OV%2Fv06lelW0RvMtxsMQAsm3BSUWujH6gWNaSjn7fk8ikornz5UtjQGgwxHw%3D%3D",
-      "open_url": "https://meli.la/2vZcCPX",
-      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BL%2BE1WqKYGG1688LPJVWU23A9CJgY%2FGHrSRLWGCc8I%2Fec7mVjMTvxirZ469oWSDN7hWqopuIZUvs9WOUu5F0WgjQmtUI1w%2Fx9NkM6Jq9bUwHzCfNuCZc%2FbEvqsFCOjl54CE%2BVnoUp3mbAqU%2Fpe2Y7%2FXcJwLhCDB8gMGpYE5ZzC2OV%2Fv06lelW0RvMtxsMQAsm3BSUWujH6gWNaSjn7fk8ikornz5UtjQGgwxHw%3D%3D",
-      "canonical_url": "https://lista.mercadolivre.com.br/5J5PKG-WL6G",
-      "short_url": "https://meli.la/2vZcCPX",
-      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BL%2BE1WqKYGG1688LPJVWU23A9CJgY%2FGHrSRLWGCc8I%2Fec7mVjMTvxirZ469oWSDN7hWqopuIZUvs9WOUu5F0WgjQmtUI1w%2Fx9NkM6Jq9bUwHzCfNuCZc%2FbEvqsFCOjl54CE%2BVnoUp3mbAqU%2Fpe2Y7%2FXcJwLhCDB8gMGpYE5ZzC2OV%2Fv06lelW0RvMtxsMQAsm3BSUWujH6gWNaSjn7fk8ikornz5UtjQGgwxHw%3D%3D",
-      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BL%2BE1WqKYGG1688LPJVWU23A9CJgY%2FGHrSRLWGCc8I%2Fec7mVjMTvxirZ469oWSDN7hWqopuIZUvs9WOUu5F0WgjQmtUI1w%2Fx9NkM6Jq9bUwHzCfNuCZc%2FbEvqsFCOjl54CE%2BVnoUp3mbAqU%2Fpe2Y7%2FXcJwLhCDB8gMGpYE5ZzC2OV%2Fv06lelW0RvMtxsMQAsm3BSUWujH6gWNaSjn7fk8ikornz5UtjQGgwxHw%3D%3D",
-      "active": true,
-      "featured": false,
-      "smart_categories": [],
-      "badges": [
-        "Beleza",
-        "Maquiagem",
-        "Olhos",
-        "Máscara de Cílios",
-        "Maravicherry",
-        "FRAN",
-        "Franciny Ehlke",
-        "Máximo Volume"
       ]
     }
   ]
