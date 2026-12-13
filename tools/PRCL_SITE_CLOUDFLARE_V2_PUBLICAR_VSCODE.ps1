@@ -1,6 +1,8 @@
 # Prensa Clara V2 — Cloudflare Pages Direct Upload
 # Uso: VSCode / PowerShell Windows. Sem ZIP, sem Microsoft Store, sem alterar o site antigo.
 # O script só publica uma pasta estática; nenhum dado de clientes é enviado.
+# R2: Cloudflare Pages publica HTML em URL limpa automaticamente.
+# Nunca recriar _redirects com regras inversas (.html -> sem extensao): gera loop.
 [CmdletBinding()]
 param(
     [string]$Root = 'E:\BlackGold_Toolworks\PRENSA_CLARA_SITE_CLOUDFLARE_V2',
@@ -15,12 +17,16 @@ $site = Join-Path $Root 'prensa-clara'
 if (!(Test-Path -LiteralPath $site -PathType Container)) {
     throw "FONTE_SITE_NAO_ENCONTRADA: $site"
 }
-$needed = @('index.html', 'privacidade.html', 'suporte.html', '404.html', '_headers', '_redirects', 'assets\style.css', 'assets\favicon.svg')
+$needed = @('index.html', 'privacidade.html', 'suporte.html', '404.html', '_headers', 'assets\style.css', 'assets\favicon.svg')
 foreach ($name in $needed) {
     $file = Join-Path $site $name
     if (!(Test-Path -LiteralPath $file -PathType Leaf)) {
         throw "FALTA_ARQUIVO: $file"
     }
+}
+$oldRedirects = Join-Path $site '_redirects'
+if (Test-Path -LiteralPath $oldRedirects) {
+    throw 'REDIRECIONAMENTO_ANTIGO_CONFLITANTE: atualize a branch com git pull --ff-only antes de publicar'
 }
 $index = Get-Content -LiteralPath (Join-Path $site 'index.html') -Raw -Encoding UTF8
 if (!$index.Contains('DA PROVA') -or !$index.Contains('PRENSA CLARA')) {
@@ -62,8 +68,10 @@ if ($LASTEXITCODE -ne 0) {
 $base = "https://$ProjectName.pages.dev"
 $urls = @(
     @{name='HOME';url="$base/";marker='DA PROVA'},
-    @{name='PRIVACIDADE';url="$base/privacidade.html";marker='Política de privacidade'},
-    @{name='SUPORTE';url="$base/suporte.html";marker='Suporte da Prensa Clara'}
+    @{name='PRIVACIDADE';url="$base/privacidade";marker='Política de privacidade'},
+    @{name='PRIVACIDADE_HTML';url="$base/privacidade.html";marker='Política de privacidade'},
+    @{name='SUPORTE';url="$base/suporte";marker='Suporte da Prensa Clara'},
+    @{name='SUPORTE_HTML';url="$base/suporte.html";marker='Suporte da Prensa Clara'}
 )
 Write-Host 'PRCL_SITE_CLOUDFLARE: 04_VERIFICACAO_HTTP' -ForegroundColor Cyan
 foreach ($item in $urls) {
