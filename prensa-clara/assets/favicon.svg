@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Prensa Clara">
-<rect width="64" height="64" rx="17" fill="#193647"/>
-<rect x="15" y="10" width="34" height="39" rx="7" fill="none" stroke="#bdece4" stroke-width="5"/>
-<path d="M23 22h18M23 30h12" fill="none" stroke="#bdece4" stroke-linecap="round" stroke-width="4"/>
-<path d="m22 48 9 8 17-21" stroke="#f6a275" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>Prensa Clara — BlackGold Toolworks</title>
+<rect width="64" height="64" rx="14" fill="#111820"/>
+<path d="M8 8h48v37L45 56H8z" fill="#ff6538"/>
+<g fill="#111820" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="29" letter-spacing="-6">
+<text x="13" y="38">PC</text>
+</g>
+<path d="M9 53h29" stroke="#111820" stroke-width="3"/>
 </svg>
