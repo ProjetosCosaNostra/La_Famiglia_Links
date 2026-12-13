@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Prensa Clara">
+<rect width="64" height="64" rx="17" fill="#193647"/>
+<rect x="15" y="10" width="34" height="39" rx="7" fill="none" stroke="#bdece4" stroke-width="5"/>
+<path d="M23 22h18M23 30h12" fill="none" stroke="#bdece4" stroke-linecap="round" stroke-width="4"/>
+<path d="m22 48 9 8 17-21" stroke="#f6a275" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
