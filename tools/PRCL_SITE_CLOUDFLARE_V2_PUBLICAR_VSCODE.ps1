@@ -15,7 +15,7 @@ $site = Join-Path $Root 'prensa-clara'
 if (!(Test-Path -LiteralPath $site -PathType Container)) {
     throw "FONTE_SITE_NAO_ENCONTRADA: $site"
 }
-$needed = @('index.html', 'privacidade.html', 'suporte.html', 'assets\style.css', 'assets\favicon.svg')
+$needed = @('index.html', 'privacidade.html', 'suporte.html', '404.html', '_headers', '_redirects', 'assets\style.css', 'assets\favicon.svg')
 foreach ($name in $needed) {
     $file = Join-Path $site $name
     if (!(Test-Path -LiteralPath $file -PathType Leaf)) {
