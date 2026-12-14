@@ -116,6 +116,11 @@
     document.documentElement.lang = lang;
     document.documentElement.dataset.locale = lang;
     translateTextNodes(lang);
+    var pageTitle = document.querySelector("head > title");
+    if (pageTitle) {
+      if (!textOrigins.has(pageTitle)) { textOrigins.set(pageTitle,pageTitle.textContent); }
+      pageTitle.textContent = translation(textOrigins.get(pageTitle),lang);
+    }
     translateAttributes(lang);
     hideRedundantEnglishSummary(lang);
     localizeInternalLinks(lang);
