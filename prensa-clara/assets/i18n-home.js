@@ -118,6 +118,5 @@ window.PRCL_TRANSLATIONS = [
 ["Fotografia de equipamento de serigrafia em uma oficina têxtil","Photograph of screen-printing equipment in a textile workshop","Fotografía de equipo de serigrafía en un taller textil"],
 ["Fotografia ilustrativa de um profissional preparando uma peça em uma prensa de serigrafia","Illustrative photo of a professional preparing a garment at a printing press","Fotografía ilustrativa de un profesional preparando una prenda en una prensa de serigrafía"],
 ["Áreas atendidas pela ferramenta","Areas covered by the tool","Áreas cubiertas por la herramienta"],
-["Menu principal","Main menu","Menú principal"],
-["PRENSA CLARA / WINDOWS / PRODUÇÃO TÊXTIL","PRENSA CLARA / WINDOWS / TEXTILE PRODUCTION","PRENSA CLARA / WINDOWS / PRODUCCIÓN TEXTIL"]
+["Menu principal","Main menu","Menú principal"]
 ];
