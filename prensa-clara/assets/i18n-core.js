@@ -117,6 +117,29 @@
       p = p.nextElementSibling;
     }
   }
+  /* A font fallback or a narrower browser viewport may change text metrics.
+     Measure actual glyph width without changing the original Portuguese layout. */
+  function fitLocalizedHero(lang) {
+    var title = document.getElementById("hero-title");
+    if (!title) { return; }
+    title.style.removeProperty("font-size");
+    if (lang === "pt-BR") { return; }
+    var lines = title.querySelectorAll(":scope > .line");
+    var room = title.clientWidth - 3;
+    if (!lines.length || room <= 0) { return; }
+    var fontSize = parseFloat(window.getComputedStyle(title).fontSize);
+    for (var tries = 0; tries < 6; tries += 1) {
+      var longest = 0;
+      lines.forEach(function (line) {
+        var range = document.createRange();
+        range.selectNodeContents(line);
+        longest = Math.max(longest, range.getBoundingClientRect().width);
+      });
+      if (longest <= room) { break; }
+      fontSize = Math.max(22, fontSize * room / longest);
+      title.style.fontSize = fontSize.toFixed(2) + "px";
+    }
+  }
   function setLanguage(lang, persist) {
     if (LOCALES.indexOf(lang) < 0) { lang = "en-US"; }
     if (persist) { savePreference(lang); }
@@ -131,6 +154,7 @@
     translateAttributes(lang);
     hideRedundantEnglishSummary(lang);
     localizeInternalLinks(lang);
+    fitLocalizedHero(lang);
     var selector = document.getElementById("prcl-locale");
     if (selector) { selector.value = lang; }
   }
@@ -169,4 +193,7 @@
   // Make manual choices available even with scripts loaded from a local file.
   createSelector();
   setLanguage(initialLocale(),false);
+  window.addEventListener("resize", function () {
+    fitLocalizedHero(document.documentElement.dataset.locale || "pt-BR");
+  });
 }());
