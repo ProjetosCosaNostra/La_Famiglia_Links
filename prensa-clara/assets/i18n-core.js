@@ -91,11 +91,18 @@
       var source = link.dataset.originalHref;
       if (!source || source.charAt(0) === "#" || /^(mailto:|tel:|https?:|javascript:)/i.test(source)) { return; }
       try {
-        var dest = new URL(source, document.baseURI);
+        var filePreview = window.location.protocol === "file:";
+        var previewSource = source;
+        if (filePreview) {
+          if (source === "./" || source === "/") { previewSource = "index.html"; }
+          else if (source === "suporte") { previewSource = "suporte.html"; }
+          else if (source === "privacidade") { previewSource = "privacidade.html"; }
+        }
+        var dest = new URL(previewSource, document.baseURI);
         if (dest.origin !== window.location.origin) { return; }
         dest.searchParams.set("lang",lang);
-        // Keep Cloudflare clean URLs; file:// previews require the full file URL.
-        link.setAttribute("href",window.location.protocol === "file:" ? dest.href : dest.pathname + dest.search + dest.hash);
+        // Preserve original Cloudflare clean URLs; local preview opens HTML files.
+        link.setAttribute("href",filePreview ? dest.href : dest.pathname + dest.search + dest.hash);
       } catch (error) { /* No unsupported URL rewriting */ }
     });
   }
