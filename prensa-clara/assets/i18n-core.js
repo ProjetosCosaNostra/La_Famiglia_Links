@@ -94,8 +94,8 @@
         var dest = new URL(source, document.baseURI);
         if (dest.origin !== window.location.origin) { return; }
         dest.searchParams.set("lang",lang);
-        // Keep Cloudflare native clean URLs and current anchors.
-        link.setAttribute("href",dest.pathname + dest.search + dest.hash);
+        // Keep Cloudflare clean URLs; file:// previews require the full file URL.
+        link.setAttribute("href",window.location.protocol === "file:" ? dest.href : dest.pathname + dest.search + dest.hash);
       } catch (error) { /* No unsupported URL rewriting */ }
     });
   }
