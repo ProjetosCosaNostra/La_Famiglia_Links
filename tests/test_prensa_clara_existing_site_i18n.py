@@ -139,11 +139,11 @@ class PrensaClaraOriginalI18nTests(unittest.TestCase):
         self.assertIn("%LOCALAPPDATA%",privacy)
         self.assertIn("Microsoft Edge WebView2 Runtime",support)
 
-    def test_en_es_hero_never_splits_word_across_lines(self):
+    def test_all_three_locales_hero_prevent_word_splits(self):
         css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
         core = (ROOT / "assets/i18n-core.js").read_text(encoding="utf-8")
         self.assertIn("/* PRCL-I18N-HERO-20261214:", css)
-        for locale in ('en-US', 'es-ES'):
+        for locale in ('pt-BR', 'en-US', 'es-ES'):
             self.assertIn(f'html[data-locale="{locale}"] .hero h1 > .line', css)
             self.assertIn(f'html[data-locale="{locale}"] .hero h1', css)
         self.assertIn("white-space:nowrap;", css)
@@ -154,7 +154,11 @@ class PrensaClaraOriginalI18nTests(unittest.TestCase):
         self.assertIn("range.getBoundingClientRect().width", core)
         self.assertIn("fitLocalizedHero(lang);", core)
         self.assertIn('window.addEventListener("resize"', core)
-        self.assertIn('if (lang === "pt-BR") { return; }', core)
+        fit = core.split("function fitLocalizedHero(lang)", 1)[1].split("function setLanguage(", 1)[0]
+        self.assertNotIn('lang === "pt-BR"', fit)
+        self.assertIn('LOCALES.indexOf(lang) < 0', fit)
+        self.assertIn(".hero-copy {min-width:0;}", css)
+        self.assertIn("grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr)", css)
 
     def test_hero_copy_is_idiomatic_and_shorter_in_en_and_es(self):
         home = {row[0]: row for row in pairs("i18n-home.js")}
