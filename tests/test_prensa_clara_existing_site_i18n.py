@@ -34,7 +34,7 @@ EXEMPT = {
     "PRENSA CLARA / BLACKGOLD TOOLWORKS",
     "404", "MOD / 01", "MOD / 02", "MOD / 03", "MOD / 04", "MOD / 05", "MOD / 06",
     "01", "02", "03", "04", "▦", "◧", "↺", "▣", "≋", "◎", "☰", "↗", ".",
-    "noindex", "index,follow", "website", "#10151c", "width=device-width, initial-scale=1",
+    "noindex", "index,follow", "website", "#10151c", "width=device-width, initial-scale=1", "width=device-width,initial-scale=1",
 }
 EXEMPT_PREFIX = ("https://", "http://", "main{", "MOD / ", "images.", "data:")
 RELEVANT_ATTRS = re.compile(r'(?:alt|aria-label|title|content)="([^"]+)"')
