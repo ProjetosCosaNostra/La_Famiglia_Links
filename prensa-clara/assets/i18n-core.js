@@ -118,12 +118,12 @@
     }
   }
   /* A font fallback or a narrower browser viewport may change text metrics.
-     Measure actual glyph width without changing the original Portuguese layout. */
+     Measure actual glyph width in all supported locales, preserving the original copy. */
   function fitLocalizedHero(lang) {
     var title = document.getElementById("hero-title");
     if (!title) { return; }
     title.style.removeProperty("font-size");
-    if (lang === "pt-BR") { return; }
+    if (LOCALES.indexOf(lang) < 0) { return; }
     var lines = title.querySelectorAll(":scope > .line");
     var room = title.clientWidth - 3;
     if (!lines.length || room <= 0) { return; }
