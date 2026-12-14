@@ -139,6 +139,32 @@ class PrensaClaraOriginalI18nTests(unittest.TestCase):
         self.assertIn("%LOCALAPPDATA%",privacy)
         self.assertIn("Microsoft Edge WebView2 Runtime",support)
 
+    def test_en_es_hero_never_splits_word_across_lines(self):
+        css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
+        core = (ROOT / "assets/i18n-core.js").read_text(encoding="utf-8")
+        self.assertIn("/* PRCL-I18N-HERO-20261214:", css)
+        for locale in ('en-US', 'es-ES'):
+            self.assertIn(f'html[data-locale="{locale}"] .hero h1 > .line', css)
+            self.assertIn(f'html[data-locale="{locale}"] .hero h1', css)
+        self.assertIn("white-space:nowrap;", css)
+        self.assertIn("overflow-wrap:normal;", css)
+        self.assertIn("@media(max-width:930px)", css)
+        self.assertIn("@media(max-width:600px)", css)
+        self.assertIn("function fitLocalizedHero(lang)", core)
+        self.assertIn("range.getBoundingClientRect().width", core)
+        self.assertIn("fitLocalizedHero(lang);", core)
+        self.assertIn('window.addEventListener("resize"', core)
+        self.assertIn('if (lang === "pt-BR") { return; }', core)
+
+    def test_hero_copy_is_idiomatic_and_shorter_in_en_and_es(self):
+        home = {row[0]: row for row in pairs("i18n-home.js")}
+        self.assertEqual(home["DA PROVA"][1:], ["FROM PROOF", "DE LA PRUEBA"])
+        self.assertEqual(home["À"][1:], ["TO", "A LA"])
+        self.assertEqual(home["PRODUÇÃO."][1:], ["PRODUCTION.", "PRODUCCIÓN."])
+        self.assertEqual(home["SEM IMPROVISO."][1:], ["NO GUESSWORK.", "SIN IMPROVISAR."])
+        # The original approved Portuguese remains authoritative and unchanged.
+        self.assertIn('<span class="line">SEM IMPROVISO.</span>', original_content("index.html"))
+
     def test_404_page_and_stylesheet_still_work(self):
         content = (ROOT / "404.html").read_text(encoding="utf-8")
         self.assertIn('href="/assets/style.css"',content)
