@@ -23,7 +23,7 @@ window.PRCL_TRANSLATIONS = [
 ["DA PROVA","FROM PROOF","DE LA PRUEBA"],
 ["À","TO","A LA"],
 ["PRODUÇÃO.","PRODUCTION.","PRODUCCIÓN."],
-["SEM IMPROVISO.","NO GUESSWORK.","SIN IMPROVISACIONES."],
+["SEM IMPROVISO.","NO GUESSWORK.","SIN IMPROVISAR."],
 ["O software para quem trabalha com uniformes e estampas de verdade. Organize cada pedido, prepare provas, controle revisões e libere a produção com segurança.","Software for people who work with real uniforms and garment printing. Organize each order, prepare proofs, track revisions and release production with confidence.","El software para quienes trabajan con uniformes y estampados reales. Organice cada pedido, prepare pruebas, controle revisiones y autorice la producción con confianza."],
 ["EXPLORAR RECURSOS","EXPLORE FEATURES","EXPLORAR FUNCIONES"],
 ["SUPORTE E INFORMAÇÕES","SUPPORT & INFORMATION","SOPORTE E INFORMACIÓN"],
