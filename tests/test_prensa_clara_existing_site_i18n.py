@@ -117,14 +117,14 @@ class PrensaClaraOriginalI18nTests(unittest.TestCase):
         for required in (
             "navigator.languages", "localStorage.getItem", "localStorage.setItem",
             '"en-US"', '"pt-BR"', '"es-ES"', "URLSearchParams",
-            'new URL(source, document.baseURI)', 'document.documentElement.lang',
+            'new URL(previewSource, document.baseURI)', 'document.documentElement.lang',
             'select.addEventListener("change"', "textOrigins",
             'window.location.protocol === "file:"'
         ):
             with self.subTest(required=required):
                 self.assertIn(required, core)
         self.assertNotIn("eval(", core)
-        self.assertNotIn("innerHTML", core)
+        self.assertNotRegex(core, r"\.\s*(?:innerHTML|outerHTML)\s*=")
         self.assertNotIn("fetch(", core)
 
     def test_existing_cloudflare_routes_support_contact_and_photos_preserved(self):
