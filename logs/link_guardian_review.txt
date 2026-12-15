@@ -1,7 +1,7 @@
 ========================================
 LINK GUARDIAN — PAINEL DE REVISÃO EXECUTIVO
 ========================================
-Atualizado em: 2026-12-14T13:53:06Z
+Atualizado em: 2026-12-15T13:54:53Z
 Itens pendentes: 15
 SKUs únicos: 15
 Prioridade alta: 15
@@ -16,7 +16,8 @@ RESUMO POR AÇÃO
 
 TOP MOTIVOS
 ----------------------------------------
-- storefront_social_lists_invalid: 15
+- storefront_social_lists_invalid: 14
+- storefront_social_profile_unconfirmed: 1
 
 BLOCOS EXECUTIVOS
 ----------------------------------------
@@ -24,26 +25,7 @@ BLOCOS EXECUTIVOS
 CORRIGIR AGORA
 ----------------------------------------
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
-Issue: #165
-Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/165
-SKU: kit-pinceis-maquiagem-13-pecas-estojo-rose
-Título: Kit de Pincéis de Maquiagem 13 Peças com Estojo Rosé
-ID ML: 5J5PKG-CU2P
-Ação sugerida: trocar_link
-Motivo: storefront_social_lists_invalid
-Bucket do motivo: storefront social /lists inválido
-Status HTTP: 200
-Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (106x /lists, 0x listing)
-Badges: Achados do Dia, Beleza, Maquiagem, Feminino, Premium, Mais Vendido, Baratinho
-open_url: https://meli.la/22qx74W
-checked_url: https://meli.la/22qx74W
-final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
-canonical_url: https://lista.mercadolivre.com.br/5J5PKG-CU2P
-
-[ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #4
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/4
 SKU: mochila-impermeavel-notebook-15-6
@@ -54,7 +36,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (194x /lists, 0x listing)
+Memória operacional: histórico recorrente (195x /lists, 0x listing)
 Badges: Achados do Dia, Mochila, Notebook, Executiva, Viagem, Romantic Crown, USB, Impermeável
 open_url: https://meli.la/2b2HyMt
 checked_url: https://meli.la/2b2HyMt
@@ -62,7 +44,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BI5jhOVjjteaywTMUmSy7jO2aw02%2FOSyuyTkgWg2%2BgrzwLPCvc3pHQCdbHMTlrM69gn8CcLo6t3Bgt8ybWfAsftZpemIK08srMJZnbTELOBmCRelQpTvzof7%2BULEoX7SEicFPfrkDfsaE11IuNyoPOL6RJooq10H3aOD2Y%2FwVwWp2a7gzywqq%2B%2Fvjjba6F1akHl%2F5w%3D%3D
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #109
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/109
 SKU: kit-2-acendedores-de-fogao-premium
@@ -73,7 +55,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (119x /lists, 0x listing)
+Memória operacional: histórico recorrente (120x /lists, 0x listing)
 Badges: Achados do Dia, Cozinha, Fogão, Acendedor de Fogão, Kit 2 Peças, Utilidades Domésticas, Casa
 open_url: https://meli.la/1XNUc7N
 checked_url: https://meli.la/1XNUc7N
@@ -81,7 +63,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BM37%2F8Hw32de7bWg9vJmlSP7A%2B0Uerjj8CN1u1guREle%2BQP1ZcQts75Kg2YxKno6REwy5LgXPxezfjZnm3QB6GZSQBCL%2Fw83rqZvUoksrgBsnJExllRKbRxV51RNJpnO8Glhw7Y27o%2BoT%2B18M2zmWnpG5yWn0IbYs0Y53PJL7kmCoZyiuNCWr%2B%2F7hTfmFayk%2BQLu%2FToAGTl1wyzXgw%3D%3D
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #123
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/123
 SKU: smart-box-proeletronic-smartpro-16gb-4k-hd-preto
@@ -92,7 +74,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (122x /lists, 1x listing)
+Memória operacional: histórico recorrente (123x /lists, 1x listing)
 Badges: Achados do Dia, Smart Box, Proeletronic, Smartpro, 16GB, 4K HD, Streaming, WiFi
 open_url: https://meli.la/2osVSUx
 checked_url: https://meli.la/2osVSUx
@@ -100,7 +82,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-XJE6&tid=718a07b2-43d1-4846-810d-350c2d98fe93
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #118
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/118
 SKU: nintendo-super-mini-premium
@@ -111,7 +93,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (192x /lists, 0x listing)
+Memória operacional: histórico recorrente (193x /lists, 0x listing)
 Badges: Achados do Dia, Retrô, 2 Controles, Nostalgia Gamer, Console Retrô, Nintendo, Mini Console
 open_url: https://meli.la/2rm5dGk
 checked_url: https://meli.la/2rm5dGk
@@ -119,7 +101,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-N3EA&tid=8f94189a-9c68-44e5-b729-f60ac41c5cd1
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #116
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/116
 SKU: smart-tv-philco-roku-32-premium
@@ -130,7 +112,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (6x /lists, 0x listing)
+Memória operacional: histórico recorrente (7x /lists, 0x listing)
 Badges: Achados do Dia, Smart TV, Philco, Roku TV, Dolby Audio, Streaming, 32 Polegadas, TV
 open_url: https://meli.la/19Lo34Y
 checked_url: https://meli.la/19Lo34Y
@@ -138,7 +120,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-AHDQ&tid=9ad0d3ed-fbc3-47c1-8b35-05a838b01d66
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #99
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/99
 SKU: kit-2-spray-cozinha-epsilon-eps-412-200ml-preto-branco
@@ -149,7 +131,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (85x /lists, 0x listing)
+Memória operacional: histórico recorrente (86x /lists, 0x listing)
 Badges: Achados do Dia, Cozinha, Spray de Óleo, Borrifador, Pulverizador, Azeite, Controle de Porção, 200ml
 open_url: https://meli.la/2gpLrhX
 checked_url: https://meli.la/2gpLrhX
@@ -157,7 +139,26 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-MQL7&tid=28946b13-8908-4b8a-8f04-b89b8ca29b4e
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
+Issue: #12
+Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/12
+SKU: camera-wifi-360-fullhd-tapo
+Título: Câmera Wi-Fi 360° Full HD (Tapo)
+ID ML: 5J5PKG-5X9V
+Ação sugerida: trocar_link
+Motivo: storefront_social_lists_invalid
+Bucket do motivo: storefront social /lists inválido
+Status HTTP: 200
+Confiança: 23 (invalido)
+Memória operacional: histórico recorrente (3x /lists, 0x listing)
+Badges: Achados do Dia, Câmera, Segurança, Wi-Fi, 360, Full HD, Tapo, Casa Inteligente
+open_url: https://mercadolivre.com/sec/14j4Duz
+checked_url: https://mercadolivre.com/sec/14j4Duz
+final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
+canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-5X9V&tid=e8aae90f-26ff-45aa-8a97-cf1dbc9e1c48
+
+[ALTA] review_only_storefront
+Quando: 2026-12-15T13:49:31Z
 Issue: #33
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/33
 SKU: cadeira-escritorio-newconcept-351049-mesh-preta
@@ -168,7 +169,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (27x /lists, 0x listing)
+Memória operacional: histórico recorrente (28x /lists, 0x listing)
 Badges: Achados do Dia, Home Office, Cadeira de Escritório, Mesh, Encosto Respirável, Altura Regulável, Giratória 360°, Preto
 open_url: https://mercadolivre.com/sec/25NyQiY
 checked_url: https://mercadolivre.com/sec/25NyQiY
@@ -176,7 +177,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-LWRG&tid=10209151-92c7-4031-8ed4-b63cce836489
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #34
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/34
 SKU: s-siqueira-kit-soquetes-46pcs-1-4-wxz9
@@ -187,7 +188,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (166x /lists, 1x listing)
+Memória operacional: histórico recorrente (167x /lists, 1x listing)
 Badges: Achados do Dia, Ferramentas, Kit de Soquetes, Catraca 1/4, Aço CRV, Maleta, Oficina, Carro
 open_url: https://meli.la/1ctTmcN
 checked_url: https://meli.la/1ctTmcN
@@ -195,7 +196,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-WXZ9&tid=d363aca7-d9e4-4d65-b74e-1054a7c14a8e
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #45
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/45
 SKU: seladora-a-vacuo-portatil-alimentos
@@ -206,7 +207,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (64x /lists, 0x listing)
+Memória operacional: histórico recorrente (65x /lists, 0x listing)
 Badges: Achados do Dia, Cozinha, Organização, Seladora a Vácuo, Alimentos, Freezer, Conservação, Prático
 open_url: https://mercadolivre.com/sec/1h91voZ
 checked_url: https://mercadolivre.com/sec/1h91voZ
@@ -214,26 +215,25 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-5FBE&tid=7e1e874d-2a0a-4c99-9b2e-ee9dea0fc631
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
-Issue: #51
-Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/51
-SKU: fita-led-5m-smart-wifi-rgb-alexa-google-fonte
-Título: Smart Mangueira Neon 5m Inteligente Wifi Rgb Alexa Google
-ID ML: 5J5PKG-N33N
+Quando: 2026-12-15T13:49:31Z
+Issue: #26
+Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/26
+SKU: ugreen-robot-nexode-gan-65w-lilas
+Título: 🔌🤖 Carregador UGREEN 65W Nexode Robot (Preto)
+ID ML: 5J5PKG-CD0N
 Ação sugerida: trocar_link
-Motivo: storefront_social_lists_invalid
-Bucket do motivo: storefront social /lists inválido
+Motivo: storefront_social_profile_unconfirmed
+Bucket do motivo: perfil social sem confirmação
 Status HTTP: 200
-Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (120x /lists, 0x listing)
-Badges: Achados do Dia, Fita LED, RGB, Wi-Fi, Alexa, Google, Smart Home, 5m
-open_url: https://meli.la/2D4sYtP
-checked_url: https://meli.la/2D4sYtP
-final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
-canonical_url: https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-F3MC&tid=9088aa15-bac3-40a0-bc24-e9760fc726eb
+Confiança: 39 (invalido)
+Badges: Achados do Dia, Tecnologia, UGREEN, Nexode, 65W, Carregador, Carga Rápida, USB-C
+open_url: https://meli.la/1uwj7zF
+checked_url: https://meli.la/1uwj7zF
+final_url: https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BMIhL3ueCOPb6LpOXQhuIJPYcWtYugO150lNS3my3jqIzIQ3ZXlSVSlkZKWly5EzVfZRkrlmAaWmeQZJ%2F%2BTo9cOffRuonMVrzSy9qD58VGLfM%2BbnW%2BwKo9UNUhxbH%2F%2BLq%2Bju10bIO%2BXpV8srPCbypND7ahhTs4%2BetNVQQgAHlu3ASRiS0Hk%2FIDFprajl2Fse1X0jvJs%3D
+canonical_url: https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BMIhL3ueCOPb6LpOXQhuIJPYcWtYugO150lNS3my3jqIzIQ3ZXlSVSlkZKWly5EzVfZRkrlmAaWmeQZJ%2F%2BTo9cOffRuonMVrzSy9qD58VGLfM%2BbnW%2BwKo9UNUhxbH%2F%2BLq%2Bju10bIO%2BXpV8srPCbypND7ahhTs4%2BetNVQQgAHlu3ASRiS0Hk%2FIDFprajl2Fse1X0jvJs%3D
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #194
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/194
 SKU: bolsa-feminina-grande-mochila-antifurto-impermeavel-reforcada
@@ -244,7 +244,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (158x /lists, 0x listing)
+Memória operacional: histórico recorrente (159x /lists, 0x listing)
 Badges: Achados do Dia, Bolsa Feminina, Mochila Feminina, Antifurto, Impermeável, Preto, Rosé, Trabalho
 open_url: https://meli.la/1Dj4GN9
 checked_url: https://meli.la/1Dj4GN9
@@ -252,7 +252,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://lista.mercadolivre.com.br/5J5PKG-4RAF
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #200
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/200
 SKU: escova-massageadora-capilar-4-em-1-led-terapeutica-cabelo
@@ -263,7 +263,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (84x /lists, 1x listing)
+Memória operacional: histórico recorrente (85x /lists, 1x listing)
 Badges: Achados do Dia, Beleza, Cabelo, Cuidados com o Cabelo, Escova Massageadora, LED Terapêutico, 4 em 1, Couro Cabeludo
 open_url: https://meli.la/2mbKAww
 checked_url: https://meli.la/2mbKAww
@@ -271,7 +271,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://lista.mercadolivre.com.br/5J5PKG-XL1P
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #215
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/215
 SKU: depilador-batom-portatil-facial-branco-rose-gold
@@ -282,7 +282,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (231x /lists, 0x listing)
+Memória operacional: histórico recorrente (232x /lists, 0x listing)
 Badges: Achados do Dia, Depilador Facial, Aparador Facial, Depilador Batom, Beleza Feminina, Autocuidado, Cuidados com a Pele, Buço
 open_url: https://meli.la/1EjNsoE
 checked_url: https://meli.la/1EjNsoE
@@ -290,7 +290,7 @@ final_url: https://www.mercadolivre.com.br/social/felipecosanostra/lists
 canonical_url: https://lista.mercadolivre.com.br/5J5PKG-23E9
 
 [ALTA] review_only_storefront
-Quando: 2026-12-14T13:47:20Z
+Quando: 2026-12-15T13:49:31Z
 Issue: #239
 Issue URL: https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/239
 SKU: o-boticario-floratta-my-blue-colonia-75ml
@@ -301,7 +301,7 @@ Motivo: storefront_social_lists_invalid
 Bucket do motivo: storefront social /lists inválido
 Status HTTP: 200
 Confiança: 23 (invalido)
-Memória operacional: histórico recorrente (52x /lists, 0x listing)
+Memória operacional: histórico recorrente (53x /lists, 0x listing)
 Badges: Achados do Dia, O Boticário, Floratta, Floratta My Blue, Perfume Feminino, Colônia Feminina, Perfumaria, Fragrância Floral
 open_url: https://meli.la/1D1EKm5
 checked_url: https://meli.la/1D1EKm5
