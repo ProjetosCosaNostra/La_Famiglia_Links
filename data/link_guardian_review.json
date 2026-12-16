@@ -1,66 +1,22 @@
 {
-  "updated_at": "2026-12-16T08:33:49Z",
-  "total_items": 15,
+  "updated_at": "2026-12-16T21:03:53Z",
+  "total_items": 14,
   "summary": {
-    "unique_skus": 15,
+    "unique_skus": 14,
     "by_state": {
-      "review_only_storefront": 15
+      "review_only_storefront": 14
     },
     "by_reason": {
-      "storefront_social_lists_invalid": 15
+      "storefront_social_lists_invalid": 14
     },
     "by_action": {
-      "trocar_link": 15
+      "trocar_link": 14
     },
-    "high_priority": 15
+    "high_priority": 14
   },
   "items": [
     {
-      "happened_at": "2026-12-16T08:27:40Z",
-      "state": "review_only_storefront",
-      "state_label": "review_only_storefront",
-      "priority": "alta",
-      "issue_number": 165,
-      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/165",
-      "issue_title": "Kit de Pincéis de Maquiagem 13 Peças com Estojo Rosé",
-      "sku": "kit-pinceis-maquiagem-13-pecas-estojo-rose",
-      "title": "Kit de Pincéis de Maquiagem 13 Peças com Estojo Rosé",
-      "id_busca": "5J5PKG-CU2P",
-      "status": 200,
-      "reason": "storefront_social_lists_invalid",
-      "reason_bucket": "storefront_social_lists_invalid",
-      "reason_bucket_label": "storefront social /lists inválido",
-      "confidence_score": 23,
-      "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (107x /lists, 0x listing)",
-      "guardian_last_good_open_url": "",
-      "guardian_last_good_check_url": "",
-      "guardian_last_good_confirmed_at": "",
-      "action_suggested": "trocar_link",
-      "needs_manual_check": true,
-      "checked_url": "https://meli.la/22qx74W",
-      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
-      "open_url": "https://meli.la/22qx74W",
-      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BFAnaSTgavOZkFpm1TgyQ60N5fjhWs%2BjAA9cu0edhfkJGB8Axt3Q0XJaAP1ljBf9ytlvPhDVzdM%2FjUhNdC8%2B5Q6p4S%2BLxIGjiKiWtux9HPdc5fjCMqytGT5l3zoUghE%2BoMUOJRq6QcKr934cIu5ZDAEq0ctcQuY0YgwX7SCWk4iwJ%2BaBo8eFKMZnqbTXJI%2BlbfL1PSCQPepEfKEDig%3D%3D",
-      "canonical_url": "https://lista.mercadolivre.com.br/5J5PKG-CU2P",
-      "short_url": "https://meli.la/22qx74W",
-      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BFAnaSTgavOZkFpm1TgyQ60N5fjhWs%2BjAA9cu0edhfkJGB8Axt3Q0XJaAP1ljBf9ytlvPhDVzdM%2FjUhNdC8%2B5Q6p4S%2BLxIGjiKiWtux9HPdc5fjCMqytGT5l3zoUghE%2BoMUOJRq6QcKr934cIu5ZDAEq0ctcQuY0YgwX7SCWk4iwJ%2BaBo8eFKMZnqbTXJI%2BlbfL1PSCQPepEfKEDig%3D%3D",
-      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BFAnaSTgavOZkFpm1TgyQ60N5fjhWs%2BjAA9cu0edhfkJGB8Axt3Q0XJaAP1ljBf9ytlvPhDVzdM%2FjUhNdC8%2B5Q6p4S%2BLxIGjiKiWtux9HPdc5fjCMqytGT5l3zoUghE%2BoMUOJRq6QcKr934cIu5ZDAEq0ctcQuY0YgwX7SCWk4iwJ%2BaBo8eFKMZnqbTXJI%2BlbfL1PSCQPepEfKEDig%3D%3D",
-      "active": true,
-      "featured": false,
-      "smart_categories": [],
-      "badges": [
-        "Achados do Dia",
-        "Beleza",
-        "Maquiagem",
-        "Feminino",
-        "Premium",
-        "Mais Vendido",
-        "Baratinho"
-      ]
-    },
-    {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -76,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (196x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (197x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -105,7 +61,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -121,7 +77,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (121x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (122x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -149,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -165,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (124x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (125x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +150,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +166,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (194x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (195x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -238,7 +194,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -254,7 +210,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (8x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (9x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -283,7 +239,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -299,7 +255,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (87x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (88x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -328,52 +284,52 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
-      "issue_number": 72,
-      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/72",
-      "issue_title": "[CMS] Produto: travesseiro-cervical-viscoelastico-ergonomico-conforto-premium",
-      "sku": "travesseiro-cervical-viscoelastico-ergonomico-conforto-premium",
-      "title": "Travesseiro Cervical Viscoelástico (Ergonômico) – Conforto Premium",
-      "id_busca": "5J5PKG-6PJ3",
+      "issue_number": 0,
+      "issue_url": "",
+      "issue_title": "",
+      "sku": "aspirador-philco-ciclone-pas1600p-1450w-15l-preto-220v-ou-127v",
+      "title": "Aspirador Philco Ciclone PAS1600P 1,5L 1450W — 2 em 1 (Vertical + Portátil) • Bocal 360° (Preto)",
+      "id_busca": "5J5PKG-86RG",
       "status": 200,
       "reason": "storefront_social_lists_invalid",
       "reason_bucket": "storefront_social_lists_invalid",
       "reason_bucket_label": "storefront social /lists inválido",
-      "confidence_score": 23,
+      "confidence_score": 22,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (1x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (1x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
       "action_suggested": "trocar_link",
       "needs_manual_check": true,
-      "checked_url": "https://meli.la/1Ktp1MN",
+      "checked_url": "https://meli.la/25C3pp1",
       "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
-      "open_url": "https://meli.la/1Ktp1MN",
-      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BBmuiY4pQNMErBQkWYSYAjRuHQ%2BgmM9iinzd1zzs40HRKY%2FUhmw86QYJScmH3rN2Sn6lfxCFVrjlQj8KWiu946OiX5htEL7oTSgbwQMFgtVSfD3ktaM%2BDTG8DZwOwxcFrz6yAbtb%2FhlcF2ftz2ehWiLnxbD%2BCbYK%2F0A6tnJIfuj%2BCwrqCk9qaSul03X7rLH2PlKmL3Q%3D",
-      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-6PJ3&tid=503ef120-7e58-4e98-8c4d-05175e72de99",
-      "short_url": "https://meli.la/1Ktp1MN",
-      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BBmuiY4pQNMErBQkWYSYAjRuHQ%2BgmM9iinzd1zzs40HRKY%2FUhmw86QYJScmH3rN2Sn6lfxCFVrjlQj8KWiu946OiX5htEL7oTSgbwQMFgtVSfD3ktaM%2BDTG8DZwOwxcFrz6yAbtb%2FhlcF2ftz2ehWiLnxbD%2BCbYK%2F0A6tnJIfuj%2BCwrqCk9qaSul03X7rLH2PlKmL3Q%3D",
-      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BBmuiY4pQNMErBQkWYSYAjRuHQ%2BgmM9iinzd1zzs40HRKY%2FUhmw86QYJScmH3rN2Sn6lfxCFVrjlQj8KWiu946OiX5htEL7oTSgbwQMFgtVSfD3ktaM%2BDTG8DZwOwxcFrz6yAbtb%2FhlcF2ftz2ehWiLnxbD%2BCbYK%2F0A6tnJIfuj%2BCwrqCk9qaSul03X7rLH2PlKmL3Q%3D",
+      "open_url": "https://meli.la/25C3pp1",
+      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BKXIx5sXfO0EoYh8jmm2UZPWewExt8zWJVQ26CuPr5DxWGjKzo5zL2zuzXc0U7iONImpzwb8gDOp8rszfNwP%2F2yGRHpsmckyCyrFKj6KW0m9MHWqWvidD8O975IkX%2Bq4VME5mgERV0ShNvVreNwQ919ZXlf3kLas92afLlqKUyAcsNYUzZ%2BJmEfwNdaxYM2105%2FJkJQ%3D",
+      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-86RG&tid=76350aad-b538-4c94-9c48-ede6a6ae556d",
+      "short_url": "https://meli.la/25C3pp1",
+      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BKXIx5sXfO0EoYh8jmm2UZPWewExt8zWJVQ26CuPr5DxWGjKzo5zL2zuzXc0U7iONImpzwb8gDOp8rszfNwP%2F2yGRHpsmckyCyrFKj6KW0m9MHWqWvidD8O975IkX%2Bq4VME5mgERV0ShNvVreNwQ919ZXlf3kLas92afLlqKUyAcsNYUzZ%2BJmEfwNdaxYM2105%2FJkJQ%3D",
+      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BKXIx5sXfO0EoYh8jmm2UZPWewExt8zWJVQ26CuPr5DxWGjKzo5zL2zuzXc0U7iONImpzwb8gDOp8rszfNwP%2F2yGRHpsmckyCyrFKj6KW0m9MHWqWvidD8O975IkX%2Bq4VME5mgERV0ShNvVreNwQ919ZXlf3kLas92afLlqKUyAcsNYUzZ%2BJmEfwNdaxYM2105%2FJkJQ%3D",
       "active": true,
       "featured": false,
       "smart_categories": [],
       "badges": [
         "Achados do Dia",
-        "Travesseiro",
-        "Cervical",
-        "Ortopédico",
-        "Viscoelástico",
-        "Ergonômico",
-        "Postura",
-        "Sono"
+        "Aspirador",
+        "Philco",
+        "Ciclone",
+        "2 em 1",
+        "Vertical",
+        "Portátil",
+        "Bocal 360°"
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -389,7 +345,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (29x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (30x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -418,7 +374,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -434,7 +390,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (168x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (169x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -463,7 +419,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -479,7 +435,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (66x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (67x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -508,7 +464,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -524,7 +480,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (160x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (161x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -553,7 +509,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -569,7 +525,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (86x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (87x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -598,7 +554,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -614,7 +570,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (233x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (234x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -643,7 +599,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T08:27:40Z",
+      "happened_at": "2026-12-16T20:58:21Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -659,7 +615,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (54x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (55x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
