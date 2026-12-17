@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:03:53Z",
+  "updated_at": "2026-12-17T05:40:27Z",
   "total_items": 14,
   "summary": {
     "unique_skus": 14,
@@ -16,7 +16,7 @@
   },
   "items": [
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -32,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (197x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (198x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -77,7 +77,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (122x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (123x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -121,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (125x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (126x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -166,7 +166,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (195x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (196x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +210,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (9x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (10x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -239,7 +239,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -255,7 +255,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (88x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (89x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -284,52 +284,46 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
       "issue_number": 0,
       "issue_url": "",
       "issue_title": "",
-      "sku": "aspirador-philco-ciclone-pas1600p-1450w-15l-preto-220v-ou-127v",
-      "title": "Aspirador Philco Ciclone PAS1600P 1,5L 1450W — 2 em 1 (Vertical + Portátil) • Bocal 360° (Preto)",
-      "id_busca": "5J5PKG-86RG",
+      "sku": "cms-produto-purificador-electrolux-pe12g-gua-gelada-fria-natural-5j5pkg-jhsa",
+      "title": "purificador-electrolux-pe12g-agua-gelada",
+      "id_busca": "5J5PKG-JHSA",
       "status": 200,
       "reason": "storefront_social_lists_invalid",
       "reason_bucket": "storefront_social_lists_invalid",
       "reason_bucket_label": "storefront social /lists inválido",
-      "confidence_score": 22,
+      "confidence_score": 20,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (1x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (4x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
       "action_suggested": "trocar_link",
       "needs_manual_check": true,
-      "checked_url": "https://meli.la/25C3pp1",
+      "checked_url": "https://meli.la/1CpXH3G",
       "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
-      "open_url": "https://meli.la/25C3pp1",
-      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BKXIx5sXfO0EoYh8jmm2UZPWewExt8zWJVQ26CuPr5DxWGjKzo5zL2zuzXc0U7iONImpzwb8gDOp8rszfNwP%2F2yGRHpsmckyCyrFKj6KW0m9MHWqWvidD8O975IkX%2Bq4VME5mgERV0ShNvVreNwQ919ZXlf3kLas92afLlqKUyAcsNYUzZ%2BJmEfwNdaxYM2105%2FJkJQ%3D",
-      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-86RG&tid=76350aad-b538-4c94-9c48-ede6a6ae556d",
-      "short_url": "https://meli.la/25C3pp1",
-      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BKXIx5sXfO0EoYh8jmm2UZPWewExt8zWJVQ26CuPr5DxWGjKzo5zL2zuzXc0U7iONImpzwb8gDOp8rszfNwP%2F2yGRHpsmckyCyrFKj6KW0m9MHWqWvidD8O975IkX%2Bq4VME5mgERV0ShNvVreNwQ919ZXlf3kLas92afLlqKUyAcsNYUzZ%2BJmEfwNdaxYM2105%2FJkJQ%3D",
-      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BKXIx5sXfO0EoYh8jmm2UZPWewExt8zWJVQ26CuPr5DxWGjKzo5zL2zuzXc0U7iONImpzwb8gDOp8rszfNwP%2F2yGRHpsmckyCyrFKj6KW0m9MHWqWvidD8O975IkX%2Bq4VME5mgERV0ShNvVreNwQ919ZXlf3kLas92afLlqKUyAcsNYUzZ%2BJmEfwNdaxYM2105%2FJkJQ%3D",
+      "open_url": "https://meli.la/1CpXH3G",
+      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BJo%2FylCRGP1VjLtwDwqcZ1ghrN%2BYdpQOSVlh40WymBxQcKv%2FSAZEjlJd9fej04YiNGNHENQgcoAzHN02cn5w9fpU%2BbnM9U44clEKwrzxm5rIh7jPFUK2Xyu0q0Ub50Ag8GtWbVkC65xvcnjIMX7urSx%2Bgxzeq9qbskJr2z%2FVE6j5YNb%2FapFkRg54YOMPH0zwhT1oKsM%3D",
+      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-JHSA&tid=c891775f-1832-439b-b399-a867db3f98be",
+      "short_url": "https://meli.la/1CpXH3G",
+      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BJo%2FylCRGP1VjLtwDwqcZ1ghrN%2BYdpQOSVlh40WymBxQcKv%2FSAZEjlJd9fej04YiNGNHENQgcoAzHN02cn5w9fpU%2BbnM9U44clEKwrzxm5rIh7jPFUK2Xyu0q0Ub50Ag8GtWbVkC65xvcnjIMX7urSx%2Bgxzeq9qbskJr2z%2FVE6j5YNb%2FapFkRg54YOMPH0zwhT1oKsM%3D",
+      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BJo%2FylCRGP1VjLtwDwqcZ1ghrN%2BYdpQOSVlh40WymBxQcKv%2FSAZEjlJd9fej04YiNGNHENQgcoAzHN02cn5w9fpU%2BbnM9U44clEKwrzxm5rIh7jPFUK2Xyu0q0Ub50Ag8GtWbVkC65xvcnjIMX7urSx%2Bgxzeq9qbskJr2z%2FVE6j5YNb%2FapFkRg54YOMPH0zwhT1oKsM%3D",
       "active": true,
       "featured": false,
       "smart_categories": [],
       "badges": [
-        "Achados do Dia",
-        "Aspirador",
-        "Philco",
-        "Ciclone",
-        "2 em 1",
-        "Vertical",
-        "Portátil",
-        "Bocal 360°"
+        "Purificador de Água Gelada",
+        "Fria e Natural Electrolux PE12G — Painel Touch Cinza"
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -345,7 +339,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (30x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (31x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -374,7 +368,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -390,7 +384,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (169x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (170x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -419,7 +413,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -435,7 +429,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (67x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (68x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -464,7 +458,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -480,7 +474,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (161x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (162x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -509,7 +503,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -525,7 +519,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (87x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (88x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -554,7 +548,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -570,7 +564,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (234x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (235x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -599,7 +593,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-16T20:58:21Z",
+      "happened_at": "2026-12-17T05:36:20Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -615,7 +609,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (55x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (56x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
