@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-22T13:54:40Z",
-  "total_items": 15,
+  "updated_at": "2026-12-22T23:01:32Z",
+  "total_items": 14,
   "summary": {
-    "unique_skus": 15,
+    "unique_skus": 14,
     "by_state": {
-      "review_only_storefront": 15
+      "review_only_storefront": 14
     },
     "by_reason": {
-      "storefront_social_lists_invalid": 15
+      "storefront_social_lists_invalid": 14
     },
     "by_action": {
-      "trocar_link": 15
+      "trocar_link": 14
     },
-    "high_priority": 15
+    "high_priority": 14
   },
   "items": [
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -32,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (116x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (117x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -76,7 +76,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (215x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (216x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -121,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (140x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (141x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -165,7 +165,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (143x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (144x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +210,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (213x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (214x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -254,7 +254,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (27x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (28x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -283,7 +283,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -299,7 +299,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (106x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (107x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -328,7 +328,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -344,7 +344,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (48x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (49x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -373,7 +373,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -389,7 +389,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (187x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (188x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -418,7 +418,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -434,7 +434,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (85x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (86x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -479,7 +479,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (121x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (122x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -508,52 +508,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
-      "state": "review_only_storefront",
-      "state_label": "review_only_storefront",
-      "priority": "alta",
-      "issue_number": 194,
-      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/194",
-      "issue_title": "Bolsa Feminina Grande Mochila Antifurto Impermeável Reforçada",
-      "sku": "bolsa-feminina-grande-mochila-antifurto-impermeavel-reforcada",
-      "title": "Bolsa Feminina Grande Mochila Antfurto Impermeável Reforçada",
-      "id_busca": "5J5PKG-1SRZ",
-      "status": 200,
-      "reason": "storefront_social_lists_invalid",
-      "reason_bucket": "storefront_social_lists_invalid",
-      "reason_bucket_label": "storefront social /lists inválido",
-      "confidence_score": 23,
-      "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (179x /lists, 0x listing)",
-      "guardian_last_good_open_url": "",
-      "guardian_last_good_check_url": "",
-      "guardian_last_good_confirmed_at": "",
-      "action_suggested": "trocar_link",
-      "needs_manual_check": true,
-      "checked_url": "https://meli.la/1Dj4GN9",
-      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
-      "open_url": "https://meli.la/1Dj4GN9",
-      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BO3Qeumf3wbZzvvM0Ff8%2Fn0hRqVFytzu7tD3AVzcguk2kzWMr8SvBYO6kOmm08qz2wKNjSYKQWVItjjHvL3U2dRs2rqAQllzShAsawZOAEHV7fnbqi%2BR3mKn17iqpddLcOlZp5zrvUOqYcAauoKB0Sz6g2oFzz0w21D6XLYlJ9GwX2LOtonlp3PFL9YqMATT9USLlnx70yoBUNknIA%3D%3D",
-      "canonical_url": "https://lista.mercadolivre.com.br/5J5PKG-4RAF",
-      "short_url": "https://meli.la/2g94WcQ",
-      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BO3Qeumf3wbZzvvM0Ff8%2Fn0hRqVFytzu7tD3AVzcguk2kzWMr8SvBYO6kOmm08qz2wKNjSYKQWVItjjHvL3U2dRs2rqAQllzShAsawZOAEHV7fnbqi%2BR3mKn17iqpddLcOlZp5zrvUOqYcAauoKB0Sz6g2oFzz0w21D6XLYlJ9GwX2LOtonlp3PFL9YqMATT9USLlnx70yoBUNknIA%3D%3D",
-      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
-      "active": true,
-      "featured": false,
-      "smart_categories": [],
-      "badges": [
-        "Achados do Dia",
-        "Bolsa Feminina",
-        "Mochila Feminina",
-        "Antifurto",
-        "Impermeável",
-        "Preto",
-        "Rosé",
-        "Trabalho"
-      ]
-    },
-    {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -569,7 +524,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (105x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (106x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -598,7 +553,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -614,7 +569,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (252x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (253x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -643,7 +598,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T13:50:09Z",
+      "happened_at": "2026-12-22T22:55:08Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -659,7 +614,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (73x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (74x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
