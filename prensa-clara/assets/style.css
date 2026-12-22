@@ -69,3 +69,6 @@ html[data-locale="es-ES"] .hero h1 > .line {
   html[data-locale="en-US"] .hero h1,
   html[data-locale="es-ES"] .hero h1 {font-size:clamp(29px,9.2vw,54px);}
 }
+
+/* Direct Microsoft Store purchase — primary above-the-fold CTA. */
+.store-hero{margin:0 0 24px}.button.store-cta{min-height:66px;padding:18px 28px;font-size:clamp(14px,1.4vw,17px);letter-spacing:.035em;line-height:1.25;text-align:center;box-shadow:0 5px 20px #ff613a35}.store-cta:focus-visible{outline:3px solid white;outline-offset:4px;clip-path:none}.hero-actions{margin-top:22px}.endcap .store-cta{flex-shrink:0;max-width:100%}@media(max-width:600px){.store-hero{margin-bottom:18px}.store-hero .store-cta{width:100%;min-height:60px;padding:14px 16px}.hero-inner{padding-top:42px}.hero-actions{margin-top:18px}.endcap .store-cta{white-space:normal}}

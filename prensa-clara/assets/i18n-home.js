@@ -1,5 +1,7 @@
 /* Prensa Clara — home locale dictionaries. Existing Portuguese site is authoritative. */
 window.PRCL_TRANSLATIONS = [
+["COMPRAR NA MICROSOFT STORE","BUY ON MICROSOFT STORE","COMPRAR EN MICROSOFT STORE"],
+["Comprar na Microsoft Store","Buy on Microsoft Store","Comprar en Microsoft Store"],
 ["Prensa Clara | Software de Estamparia — BlackGold Toolworks","Prensa Clara | Print Shop Software — BlackGold Toolworks","Prensa Clara | Software de Estampación — BlackGold Toolworks"],
 ["Prensa Clara — estúdio profissional para provas de uniformes e controle de produção têxtil no Windows. Pedidos, revisões, fichas de bancada e pré-impressão 300 PPI.","Prensa Clara — professional uniform proofing and textile production tracking for Windows. Orders, revisions, work sheets and 300 PPI prepress.","Prensa Clara — estudio profesional de pruebas de uniformes y seguimiento de producción textil para Windows. Pedidos, revisiones, fichas de taller y preimpresión a 300 PPI."],
 ["Prensa Clara | Da prova à produção. Sem improviso.","Prensa Clara | From proof to production. No guesswork.","Prensa Clara | De la prueba a la producción. Sin improvisaciones."],
@@ -27,7 +29,7 @@ window.PRCL_TRANSLATIONS = [
 ["O software para quem trabalha com uniformes e estampas de verdade. Organize cada pedido, prepare provas, controle revisões e libere a produção com segurança.","Software for people who work with real uniforms and garment printing. Organize each order, prepare proofs, track revisions and release production with confidence.","El software para quienes trabajan con uniformes y estampados reales. Organice cada pedido, prepare pruebas, controle revisiones y autorice la producción con confianza."],
 ["EXPLORAR RECURSOS","EXPLORE FEATURES","EXPLORAR FUNCIONES"],
 ["SUPORTE E INFORMAÇÕES","SUPPORT & INFORMATION","SOPORTE E INFORMACIÓN"],
-["Windows 10/11 · Arquitetura x64 · Disponibilização pela Microsoft Store em preparação.","Windows 10/11 · x64 architecture · Microsoft Store distribution in preparation.","Windows 10/11 · Arquitectura x64 · Distribución por Microsoft Store en preparación."],
+["Windows 10/11 · Arquitetura x64 · Disponível na Microsoft Store.","Windows 10/11 · x64 architecture · Available on Microsoft Store.","Windows 10/11 · Arquitectura x64 · Disponible en Microsoft Store."],
 ["Destaque técnico","Technical highlight","Aspecto técnico destacado"],
 ["Pré-impressão com verificação de resolução efetiva, escala física e requisitos de liberação do lote.","Prepress checks for effective resolution, physical scale and batch release requirements.","Comprobaciones de preimpresión de resolución efectiva, escala física y requisitos de autorización del lote."],
 ["Foto ilustrativa do setor:","Industry illustration:","Imagen ilustrativa del sector:"],
@@ -103,9 +105,9 @@ window.PRCL_TRANSLATIONS = [
 ["Onde ficam os dados dos meus pedidos?","Where is my order data stored?","¿Dónde se guardan mis pedidos?"],
 ["No perfil local do usuário do Windows, em banco SQLite. Não há sincronização de pedidos com uma conta BlackGold em nuvem nesta edição.","In a local SQLite database under your Windows user profile. This edition has no order synchronization with a BlackGold cloud account.","En una base de datos SQLite local del perfil de usuario de Windows. Esta edición no sincroniza pedidos con una cuenta BlackGold en la nube."],
 ["Já posso comprar na Microsoft Store?","Can I buy it from Microsoft Store now?","¿Ya puedo comprarlo en Microsoft Store?"],
-["A Prensa Clara está em preparação para publicação na Microsoft Store. Esta página é informativa e não recebe pagamentos nem fornece download não oficial.","Prensa Clara is being prepared for Microsoft Store publication. This page is informational and does not accept payments or offer unofficial downloads.","Prensa Clara se está preparando para su publicación en Microsoft Store. Esta página es informativa y no acepta pagos ni ofrece descargas no oficiales."],
+["Sim. A compra e a instalação são realizadas diretamente pela Microsoft Store.","Yes. Purchase and installation are handled directly by Microsoft Store.","Sí. La compra y la instalación se realizan directamente en Microsoft Store."],
 ["MAIS CLAREZA EM CADA PEÇA. MAIS CONTROLE EM CADA PEDIDO.","MORE CLARITY FOR EVERY GARMENT. MORE CONTROL FOR EVERY ORDER.","MÁS CLARIDAD EN CADA PRENDA. MÁS CONTROL EN CADA PEDIDO."],
-["Prensa Clara para Windows · Microsoft Store em preparação.","Prensa Clara for Windows · Microsoft Store publication in preparation.","Prensa Clara para Windows · Publicación en Microsoft Store en preparación."],
+["Prensa Clara para Windows · Disponível na Microsoft Store.","Prensa Clara for Windows · Available on Microsoft Store.","Prensa Clara para Windows · Disponible en Microsoft Store."],
 ["ENTRE EM CONTATO","CONTACT SUPPORT","CONTACTAR CON SOPORTE"],
 ["Estúdio Windows para organização de pedidos, provas e produção de uniformes personalizados.","Windows studio for organizing orders, proofs and custom uniform production.","Estudio Windows para organizar pedidos, pruebas y producción de uniformes personalizados."],
 ["PRODUTO","PRODUCT","PRODUCTO"],

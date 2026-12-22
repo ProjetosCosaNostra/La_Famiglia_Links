@@ -12,9 +12,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "prensa-clara"
 PAGES = {
-    "index.html": ("i18n-home.js", "214d2b6407dc7415a8e83eeec8127d568c313f23"),
+    "index.html": ("i18n-home.js", "05c30e32e9f3384c402c23d751f0e624e3901871"),
     "privacidade.html": ("i18n-privacy.js", "ada699fe9860945599eda31d3236deab3d9e162d"),
-    "suporte.html": ("i18n-support.js", "1dca55db2a97955cdf06b4f658002e47871e8d48"),
+    "suporte.html": ("i18n-support.js", "79e45f9aa17f6adbbf2a442a8866c2120a0c391e"),
     "404.html": ("i18n-404.js", "9b49142de7ad3144919f0a5adeff320014f95050"),
 }
 CSS_ORIGINAL_BLOB = "f365790ae3a6c17e436d0ac65eb1b295d34ac46b"
@@ -62,10 +62,25 @@ def pairs(path):
 
 
 class PrensaClaraOriginalI18nTests(unittest.TestCase):
-    def test_site_pages_preserve_exact_baseline_except_scripts(self):
+    def test_site_pages_preserve_approved_commercial_baseline_except_scripts(self):
         for page, (_, expected) in PAGES.items():
             with self.subTest(page=page):
                 self.assertEqual(git_blob(original_content(page)), expected)
+
+    def test_direct_store_purchase_ctas(self):
+        url = "https://apps.microsoft.com/detail/9nd503fq7736"
+        home = original_content("index.html")
+        support = original_content("suporte.html")
+        self.assertEqual(home.count('href="' + url + '"'), 3)
+        hero = home.split('<section class="hero"', 1)[1].split("</section>", 1)[0]
+        self.assertIn('class="button store-cta" href="' + url + '"', hero)
+        self.assertLess(hero.index(url), hero.index('<p class="lead">'))
+        self.assertIn('href="' + url + '"', support)
+        for file in ("index.html", "suporte.html"):
+            self.assertNotRegex(original_content(file), r"Microsoft Store em preparação|preparação para distribuição|preparação para publicação")
+        translations = {row[0]: row for row in pairs("i18n-home.js")}
+        self.assertEqual(translations["COMPRAR NA MICROSOFT STORE"][1:], ["BUY ON MICROSOFT STORE", "COMPRAR EN MICROSOFT STORE"])
+        self.assertIn(".button.store-cta{min-height:66px", (ROOT / "assets/style.css").read_text(encoding="utf-8"))
 
     def test_original_css_theme_is_identical(self):
         source = (ROOT / "assets/style.css").read_text(encoding="utf-8")
