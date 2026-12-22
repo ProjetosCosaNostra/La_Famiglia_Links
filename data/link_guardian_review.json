@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-22T00:27:57Z",
-  "total_items": 14,
+  "updated_at": "2026-12-22T13:54:40Z",
+  "total_items": 15,
   "summary": {
-    "unique_skus": 14,
+    "unique_skus": 15,
     "by_state": {
-      "review_only_storefront": 14
+      "review_only_storefront": 15
     },
     "by_reason": {
-      "storefront_social_lists_invalid": 14
+      "storefront_social_lists_invalid": 15
     },
     "by_action": {
-      "trocar_link": 14
+      "trocar_link": 15
     },
-    "high_priority": 14
+    "high_priority": 15
   },
   "items": [
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -32,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (115x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (116x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -76,7 +76,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (214x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (215x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -121,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (139x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (140x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -165,7 +165,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (142x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (143x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +210,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (212x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (213x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -254,7 +254,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (26x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (27x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -283,7 +283,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -299,7 +299,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (105x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (106x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -328,7 +328,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -344,7 +344,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (47x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (48x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -373,7 +373,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -389,7 +389,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (186x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (187x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -418,7 +418,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -434,7 +434,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (84x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (85x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -463,7 +463,52 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
+      "state": "review_only_storefront",
+      "state_label": "review_only_storefront",
+      "priority": "alta",
+      "issue_number": 51,
+      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/51",
+      "issue_title": "[CMS] Produto: Fita LED 5m Smart Wi-Fi RGB (Alexa/Google) + Fonte",
+      "sku": "fita-led-5m-smart-wifi-rgb-alexa-google-fonte",
+      "title": "Smart Mangueira Neon 5m Inteligente Wifi Rgb Alexa Google",
+      "id_busca": "5J5PKG-N33N",
+      "status": 200,
+      "reason": "storefront_social_lists_invalid",
+      "reason_bucket": "storefront_social_lists_invalid",
+      "reason_bucket_label": "storefront social /lists inválido",
+      "confidence_score": 23,
+      "confidence_bucket": "invalido",
+      "memory_note": "histórico recorrente (121x /lists, 0x listing)",
+      "guardian_last_good_open_url": "",
+      "guardian_last_good_check_url": "",
+      "guardian_last_good_confirmed_at": "",
+      "action_suggested": "trocar_link",
+      "needs_manual_check": true,
+      "checked_url": "https://meli.la/2D4sYtP",
+      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
+      "open_url": "https://meli.la/2D4sYtP",
+      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BM6lchADpznaGKoNliepS%2FDTY7DTqmZ3dC07Oeuc6l8mAVPlYH2KiVKMcSlzX9r81sRIeXE5Sklg2EnrtIGIwV3iv3E3Kylxwe03Iihv4fndQlv54K4bO5M4f1WrR4sa%2F36FmiAOQW6yTDKSV%2FjSr5cBD6fyPJ2DSHhW2rVc7Z8L8S1NmdNNz5SPzZDmUV5ElmJQNy4%3D",
+      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-F3MC&tid=9088aa15-bac3-40a0-bc24-e9760fc726eb",
+      "short_url": "",
+      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BM6lchADpznaGKoNliepS%2FDTY7DTqmZ3dC07Oeuc6l8mAVPlYH2KiVKMcSlzX9r81sRIeXE5Sklg2EnrtIGIwV3iv3E3Kylxwe03Iihv4fndQlv54K4bO5M4f1WrR4sa%2F36FmiAOQW6yTDKSV%2FjSr5cBD6fyPJ2DSHhW2rVc7Z8L8S1NmdNNz5SPzZDmUV5ElmJQNy4%3D",
+      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BM6lchADpznaGKoNliepS%2FDTY7DTqmZ3dC07Oeuc6l8mAVPlYH2KiVKMcSlzX9r81sRIeXE5Sklg2EnrtIGIwV3iv3E3Kylxwe03Iihv4fndQlv54K4bO5M4f1WrR4sa%2F36FmiAOQW6yTDKSV%2FjSr5cBD6fyPJ2DSHhW2rVc7Z8L8S1NmdNNz5SPzZDmUV5ElmJQNy4%3D",
+      "active": true,
+      "featured": false,
+      "smart_categories": [],
+      "badges": [
+        "Achados do Dia",
+        "Fita LED",
+        "RGB",
+        "Wi-Fi",
+        "Alexa",
+        "Google",
+        "Smart Home",
+        "5m"
+      ]
+    },
+    {
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -479,7 +524,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (178x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (179x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -508,7 +553,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -524,7 +569,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (104x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (105x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -553,7 +598,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -569,7 +614,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (251x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (252x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -598,7 +643,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-22T00:21:49Z",
+      "happened_at": "2026-12-22T13:50:09Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -614,7 +659,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (72x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (73x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
