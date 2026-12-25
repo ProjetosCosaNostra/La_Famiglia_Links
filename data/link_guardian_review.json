@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-25T13:35:35Z",
-  "total_items": 11,
+  "updated_at": "2026-12-25T22:46:39Z",
+  "total_items": 12,
   "summary": {
-    "unique_skus": 11,
+    "unique_skus": 12,
     "by_state": {
-      "review_only_storefront": 11
+      "review_only_storefront": 12
     },
     "by_reason": {
-      "storefront_social_lists_invalid": 11
+      "storefront_social_lists_invalid": 12
     },
     "by_action": {
-      "trocar_link": 11
+      "trocar_link": 12
     },
-    "high_priority": 11
+    "high_priority": 12
   },
   "items": [
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -32,7 +32,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (224x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (225x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -77,7 +77,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (149x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (150x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -121,7 +121,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (152x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (153x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -166,7 +166,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (222x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (223x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -210,7 +210,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (36x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (37x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -239,7 +239,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -255,7 +255,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (115x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (116x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -284,7 +284,52 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
+      "state": "review_only_storefront",
+      "state_label": "review_only_storefront",
+      "priority": "alta",
+      "issue_number": 32,
+      "issue_url": "https://github.com/ProjetosCosaNostra/La_Famiglia_Links/issues/32",
+      "issue_title": "[CMS] Produto: Teclado Mecânico Redragon Kumara 552W-2 ABNT2 (Lunar White) – Outemu DIY Brown + Luz Vermelha",
+      "sku": "teclado-redragon-kumara-552w2-lunar-white-abnt2-outemu-brown",
+      "title": "Teclado gamer Redragon Kumara QWERTY Outemu Black português Brasil cor preto com luz RGB",
+      "id_busca": "5J5PKG-Q48S",
+      "status": 200,
+      "reason": "storefront_social_lists_invalid",
+      "reason_bucket": "storefront_social_lists_invalid",
+      "reason_bucket_label": "storefront social /lists inválido",
+      "confidence_score": 23,
+      "confidence_bucket": "invalido",
+      "memory_note": "histórico recorrente (25x /lists, 0x listing)",
+      "guardian_last_good_open_url": "",
+      "guardian_last_good_check_url": "",
+      "guardian_last_good_confirmed_at": "",
+      "action_suggested": "trocar_link",
+      "needs_manual_check": true,
+      "checked_url": "https://meli.la/1cJzSff",
+      "final_url": "https://www.mercadolivre.com.br/social/felipecosanostra/lists",
+      "open_url": "https://meli.la/1cJzSff",
+      "check_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BLPZTO930CYQUXah7Q6o%2FfHZousz7NX9mprUWhCMsrCE9B8z552OLTIicHLMJLLHZDQ9i%2FEiix1HqRFzJJYF5E%2Bef5h4B6AovRgRP5rM12DPgQijdvhyAZHQpwQp9VWniUpW8Y1%2FvAzZ%2F%2B2HyQ5NzeqXd8M%2B2jXAy4AyMVwi8lOGdesWD3jideq%2Fc5i7nQ7t%2FD9mjT8%3D",
+      "canonical_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.mercadolivre.com.br%2F5J5PKG-P2C6&tid=871d12eb-f762-4861-b870-73282a054336",
+      "short_url": "",
+      "resolved_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BLPZTO930CYQUXah7Q6o%2FfHZousz7NX9mprUWhCMsrCE9B8z552OLTIicHLMJLLHZDQ9i%2FEiix1HqRFzJJYF5E%2Bef5h4B6AovRgRP5rM12DPgQijdvhyAZHQpwQp9VWniUpW8Y1%2FvAzZ%2F%2B2HyQ5NzeqXd8M%2B2jXAy4AyMVwi8lOGdesWD3jideq%2Fc5i7nQ7t%2FD9mjT8%3D",
+      "guardian_last_final_url": "https://www.mercadolivre.com.br/social/felipecosanostra?matt_word=fr20250124223606&matt_tool=30833118&forceInApp=true&ref=BLPZTO930CYQUXah7Q6o%2FfHZousz7NX9mprUWhCMsrCE9B8z552OLTIicHLMJLLHZDQ9i%2FEiix1HqRFzJJYF5E%2Bef5h4B6AovRgRP5rM12DPgQijdvhyAZHQpwQp9VWniUpW8Y1%2FvAzZ%2F%2B2HyQ5NzeqXd8M%2B2jXAy4AyMVwi8lOGdesWD3jideq%2Fc5i7nQ7t%2FD9mjT8%3D",
+      "active": true,
+      "featured": false,
+      "smart_categories": [],
+      "badges": [
+        "Achados do Dia",
+        "Teclado Mecânico",
+        "Gamer",
+        "Redragon",
+        "Kumara",
+        "ABNT2",
+        "Português Brasil",
+        "Lunar White"
+      ]
+    },
+    {
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -300,7 +345,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (57x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (58x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -329,7 +374,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -345,7 +390,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (196x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (197x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -374,7 +419,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -390,7 +435,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (94x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (95x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -419,7 +464,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -435,7 +480,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (114x /lists, 1x listing)",
+      "memory_note": "histórico recorrente (115x /lists, 1x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
@@ -464,7 +509,7 @@
       ]
     },
     {
-      "happened_at": "2026-12-25T13:30:01Z",
+      "happened_at": "2026-12-25T22:42:39Z",
       "state": "review_only_storefront",
       "state_label": "review_only_storefront",
       "priority": "alta",
@@ -480,7 +525,7 @@
       "reason_bucket_label": "storefront social /lists inválido",
       "confidence_score": 23,
       "confidence_bucket": "invalido",
-      "memory_note": "histórico recorrente (261x /lists, 0x listing)",
+      "memory_note": "histórico recorrente (262x /lists, 0x listing)",
       "guardian_last_good_open_url": "",
       "guardian_last_good_check_url": "",
       "guardian_last_good_confirmed_at": "",
